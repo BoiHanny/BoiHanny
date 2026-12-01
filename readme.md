@@ -4,7 +4,7 @@
   <img src="./assets/hanny-banner-dark.svg" alt="Hanny — technology, architecture, software" width="1280">
 </picture>
 
-I’m a **technology strategist and solutions architect** with a background in hands-on software development, product management, and IT. I work on enterprise applications, workflow automation, and custom AI systems for around **7 years**.
+I’m a **technology strategist and solutions architect** with a background in hands-on software development, product management, and IT. I work on enterprise applications, workflow automation, and custom AI systems for around **8 years**.
 
 I like getting to the heart of a problem, choosing the right tools, and taking an idea through to a working product. That means thinking about the architecture, the data, and the person who has to use it.
 
